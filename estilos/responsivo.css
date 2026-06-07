@@ -1,0 +1,146 @@
+/* RESPONSIVIDADE - MEDIA QUERIES */
+
+:root {
+  /* Escalonamento de margens baseado em Viewports */
+  --margem-p: 60px;
+  --margem-m: 80px;
+  --margem-g: 100px;
+
+  --padding-p: 80px;
+  --padding-m: 120px;
+  --padding-g: 140px;
+}
+
+/* Dispositivos Móveis (Smartphones vertical/horizontal - até 600px) */
+@media (max-width: 600px) {
+  header {
+    padding: 3px 8px;
+  }
+
+  .principal {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--margem-p) 6%;
+  }
+
+  .texto-principal {
+    max-width: 90%;
+  }
+
+  .texto-principal h2 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+  }
+
+  .texto-principal p {
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+  }
+
+  .botao-principal {
+    margin-top: 15px;
+    margin-bottom: 25px;
+  }
+
+  .relogio img {
+    max-width: 240px;
+  }
+
+  .card {
+    width: 85%;
+    max-width: 300px;
+  }
+
+  h3#modelo {
+    margin: var(--margem-p) 0 20px;
+  }
+
+  .cards {
+    margin-bottom: var(--margem-p);
+  }
+
+  .form-section {
+    padding: var(--padding-p) 0;
+  }
+}
+
+/* Tablets (Visualização em modo Retrato/Paisagem - 768px até 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .texto-principal {
+    max-width: 60%;
+  }
+
+  .texto-principal h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+
+  .texto-principal p {
+    font-size: 1.2rem;
+    margin-bottom: 18px;
+  }
+
+  .botao-principal {
+    padding: 12px 20px;
+    font-size: 1rem;
+  }
+
+  .card {
+    width: 260px;
+  }
+
+  h3#modelo {
+    margin: var(--margem-m) 0 30px;
+  }
+
+  .cards {
+    margin-bottom: var(--margem-m);
+  }
+
+  .form-section {
+    padding: 110px 0;
+  }
+}
+
+/* Telas Grandes (Desktops e Notebooks de alta resolução - a partir de 1048px) */
+@media (min-width: 1048px) {
+  ul li:last-child {
+    margin-right: 30px;
+  }
+
+  .texto-principal {
+    max-width: 45%;
+  }
+
+  .texto-principal h2 {
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+  }
+
+  .texto-principal p {
+    font-size: 1.3rem;
+    margin-bottom: 22px;
+  }
+
+  .botao-principal {
+    padding: 14px 24px;
+    font-size: 1.1rem;
+  }
+
+  .card {
+    width: 280px;
+  }
+
+  h3#modelo {
+    margin: var(--margem-g) 0 40px;
+  }
+
+  .cards {
+    margin-bottom: var(--margem-g);
+    gap: 40px;
+  }
+
+  .form-section {
+    padding: var(--padding-g) 0;
+  }
+}

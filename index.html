@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relógio Inteligente</title>
+  <!-- Arquivos de estilos CSS -->
+  <link rel="stylesheet" href="estilos/estilo.css">
+  <link rel="stylesheet" href="estilos/responsivo.css">
+  <!-- FAVICON (Ícone exibido na aba do navegador) -->
+  <link rel="shortcut icon" type="image/x-icon" href="imagens/favicon.ico">
+</head>
+<body>
+  <!-- CABEÇALHO / NAVEGAÇÃO -->
+  <header>
+    <nav class="container-navegacao">
+      <a href="#inicio" class="logo">
+        <img src="imagens/logo.png" alt="Logo Smart Watch">
+      </a>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#modelo">Produtos</a></li>
+        <!-- Link com destaque visual -->
+        <li><a href="#cadastro" class="destaque">Cadastre-se</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main>
+    <section id="inicio" class="principal">
+      <div class="texto-principal">
+        <h2>Revolucione sua rotina com o novo <br> Smart Watch</h2>
+        <p>
+          Elegância, tecnologia e saúde no seu pulso. Experimente o futuro hoje.
+        </p>
+        <a href="#modelo" class="botao-principal">Explorar Modelos</a>
+      </div>
+
+      <div class="relogio">
+        <img src="imagens/relogio.png" alt="Relógio Smart Watch">
+      </div>
+    </section>
+    <!-- Área de cards dos produtos -->
+    <h3 id="modelo">Modelos Disponíveis</h3>
+    <section class="cards">
+      <div class="card">
+        <h4>Smart Watch X</h4>
+        <p>
+          Design moderno e bateria de 7 dias.
+        </p>
+        <p class="preco">
+          R$ 250
+        </p>
+        <button type="button" class="botao-compra">Comprar</button>
+      </div>
+      <div class="card">
+        <h4>Smart Watch Pro</h4>
+        <p>
+          Mais desempenho para quem busca performance.
+        </p>
+        <p class="preco">
+          R$ 320
+        </p>
+        <button type="button" class="botao-compra">Comprar</button>
+      </div>
+      <div class="card">
+        <h4>Smart Watch Ultra</h4>
+        <p>
+          Resistência, GPS avançado e funcionalidades premium.
+        </p>
+        <p class="preco">
+          R$ 450
+        </p>
+        <button type="button" class="botao-compra">Comprar</button>
+      </div>
+    </section>
+  </main>
+  <!-- FORMULÁRIO -->
+  <section id="cadastro" class="form-section">
+    <form class="caixa">
+      <h4>Cadastre-se e receba novidades!</h4>
+      <input type="text" placeholder="Nome">
+      <input type="email" placeholder="Email">
+      <button type="submit" class="botao-form">Cadastrar</button>
+    </form>
+  </section>
+  <!-- RODAPÉ -->
+  <footer>
+    <p>
+      &copy; 2025 Relógio Inteligente - Todos os direitos reservados.
+    </p>
+  </footer>
+</body>
+</html>
